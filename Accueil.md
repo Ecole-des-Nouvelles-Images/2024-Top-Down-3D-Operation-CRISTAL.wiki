@@ -36,7 +36,7 @@ Ce Wiki accueil et rassemble tous les documents de conceptions et ressources cr�
     * Système de Réputation
     * Objectif Macro / Quotas
     * Menu Interactif
-* ##### Boucle de Jeu
+* #### Boucle de Jeu
   * Phases de transit
     * Réparations
     * Améliorations
