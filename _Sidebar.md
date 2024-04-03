@@ -28,7 +28,7 @@
                         <li>
                             <details>
                                 <summary><a href=""><h3>Systèmes de jeu</h3></a></summary>
-                                <ul style="list-style-position: inside;">
+                                <ul style="list-style-position: inside; list-style-type: none">
                                     <li><a href=""><h4>Le Convoi</h4></a></li>
                                     <li><a href=""><h4>Les Modules</h4></a></li>
                                     <li><a href=""><h4>Ressources récupérable</h4></a></li>
