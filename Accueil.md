@@ -4,7 +4,7 @@ Ce Wiki accueil et rassemble tous les documents de conceptions et ressources cr�
 > [!NOTE]
 > Par la nature Agile du développement, le contenu se veut volatile et susceptible de changements au gré des itérations et des tournants dans le développement.
 
-# Accueil du Wiki
+# Sommaire
 
 ## Concept
 * Intention
