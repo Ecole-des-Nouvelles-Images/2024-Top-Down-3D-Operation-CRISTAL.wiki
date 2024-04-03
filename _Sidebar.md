@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <style>
     .header-1 {
         font-size: 2em;
