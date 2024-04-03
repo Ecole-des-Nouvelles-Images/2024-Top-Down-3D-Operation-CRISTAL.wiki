@@ -15,10 +15,10 @@ Dans cette optique, on souhaite proposer une ambiance accueillante visuellement 
 
 <div style="-webkit-column-count: 2; -moz-column-count: 2; column-count: 2; -webkit-column-rule: 1px dotted #e0e0e0; -moz-column-rule: 1px dotted #e0e0e0; column-rule: 1px dotted #e0e0e0;">
     <div style="display: inline-block;">
-        <img src="C:\Users\c.boyer\Travail\Top-Down-3D-Virtual-Vanguard.wiki\Resources\Legitimate-Research-Jetpack-Joyride.jpg"/>
+        <img src="Resources\Legitimate-Research-Jetpack-Joyride.jpg"/>
     </div>
     <div style="display: inline-block;">
-        <img src="C:\Users\c.boyer\Travail\Top-Down-3D-Virtual-Vanguard.wiki\Resources\astroneer.jpg"/>
+        <img src="Resources\astroneer.jpg"/>
     </div>
 </div>
 
