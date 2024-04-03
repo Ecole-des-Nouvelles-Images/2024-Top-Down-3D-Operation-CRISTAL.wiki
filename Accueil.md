@@ -8,7 +8,7 @@ Ce Wiki accueil et rassemble tous les documents de conceptions et ressources cr√
 
 ## [[Concept]]
 
-* [[Intention]]
+* [[Intentions]]
   * Volont√©s
 * [[Univers]]
 * [[Direction Artistique]]
@@ -16,7 +16,7 @@ Ce Wiki accueil et rassemble tous les documents de conceptions et ressources cr√
   * [[Interface Utilisateur]]
 * [[Ambiance sonore et SFX]]
 
-## [[Game Design]]
+## [[Game Design|Game-Design]]
 
 * ### [[Syst√®mes de jeu]]
   
