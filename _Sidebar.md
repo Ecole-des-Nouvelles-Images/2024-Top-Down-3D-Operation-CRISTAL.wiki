@@ -1,6 +1,7 @@
-# Navigation
-
-## Accueil
+<details open>
+<summary>
+<h1>Acceuil</h1>
+</summary>
 
 * ### Concept
   * #### Intentions
@@ -19,3 +20,4 @@
   * #### Boucle de jeu
     * ##### Phases de transit
     * ##### Phases d'arrêt
+</details
