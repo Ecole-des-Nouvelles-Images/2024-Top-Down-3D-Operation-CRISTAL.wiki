@@ -6,7 +6,7 @@ Ce Wiki accueil et rassemble tous les documents de conceptions et ressources cr√
 
 # Sommaire
 
-## [[Concept]]
+## [[Concept|wiki/Concept]]
 
 * [[Intentions]]
   * Volont√©s
