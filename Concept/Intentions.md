@@ -24,5 +24,4 @@ Afin de répondre à cette intention d’*accessibilité*, une attention particu
 
 Une des intentions est également portée sur l’immersion des joueurs. Cela passe par l’[Interface Utilisateur](Interface-Utilisateur) et l’[univers sonore](Ambiance-Sonore-et-SFX).
 Manette en main, le jeu doit être **intuitif** et doit mettre en place le nécessaire pour **guider** les joueurs parmi les nombreuses mécaniques du jeu.
-Dans la mesure du possible.
 
