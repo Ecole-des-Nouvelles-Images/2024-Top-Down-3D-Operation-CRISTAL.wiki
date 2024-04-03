@@ -6,7 +6,7 @@ Ce Wiki accueil et rassemble tous les documents de conceptions et ressources cr√
 
 # Sommaire
 
-## (Concept)[https://github.com/Ecole-des-Nouvelles-Images/Top-Down-3D-Virtual-Vanguard/wiki/Concept]
+## [Concept](https://github.com/Ecole-des-Nouvelles-Images/Top-Down-3D-Virtual-Vanguard/wiki/Concept)
 * Intention
   * Volont√©s
 * Univers
