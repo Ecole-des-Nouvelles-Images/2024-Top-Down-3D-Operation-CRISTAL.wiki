@@ -6,7 +6,7 @@ Ce Wiki accueil et rassemble tous les documents de conceptions et ressources cr√
 
 # Sommaire
 
-## [[Concept|wiki/Concept]]
+## [Concept](Concept)
 
 * [[Intentions]]
   * Volont√©s
@@ -16,7 +16,7 @@ Ce Wiki accueil et rassemble tous les documents de conceptions et ressources cr√
   * [[Interface Utilisateur]]
 * [[Ambiance sonore et SFX]]
 
-## [[Game Design|Game-Design]]
+## [Game Design](Game-Design)
 
 * ### [[Syst√®mes de jeu]]
   
