@@ -13,14 +13,8 @@ Ce document résume et décrit la vision globale du  jeu ainsi que les différen
 Le jeu se veut accessible à une large base de joueurs, qu’ils soient occasionnels ou amateurs confirmé de jeux coopératifs.
 Dans cette optique, on souhaite proposer une ambiance accueillante visuellement et introduire un humour latent et un peu loufoque au travers d’un [Univers](Univers) futuriste, exotique et légèrement décalé.
 
-<div style="-webkit-column-count: 2; -moz-column-count: 2; column-count: 2; -webkit-column-rule: 1px dotted #e0e0e0; -moz-column-rule: 1px dotted #e0e0e0; column-rule: 1px dotted #e0e0e0;">
-    <div style="display: inline-block;">
-        <img src="Resources\Legitimate-Research-Jetpack-Joyride.jpg"/>
-    </div>
-    <div style="display: inline-block;">
-        <img src="Resources\astroneer.jpg"/>
-    </div>
-</div>
+| ![](Resources\astroneer.jpg) | ![](Resources\Legitimate-Research-Jetpack-Joyride.jpg) |
+| ---------------------------- | ------------------------------------------------------ |
 
 Afin de répondre à cette intention d’*accessibilité*, une attention particulière devra être portée sur la [Difficulté](Difficulté) et les [Contrôles](Contrôles).
 
