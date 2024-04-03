@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="cb3f1366-6fe2-49d1-b820-f6a329714c42" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/_Sidebar.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/_Sidebar.md" beforeDir="false" />
-    </list>
+    <list default="true" id="cb3f1366-6fe2-49d1-b820-f6a329714c42" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -51,7 +48,7 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1712149088482</updated>
-      <workItem from="1712149091405" duration="1785000" />
+      <workItem from="1712149091405" duration="2231000" />
     </task>
     <servers />
   </component>

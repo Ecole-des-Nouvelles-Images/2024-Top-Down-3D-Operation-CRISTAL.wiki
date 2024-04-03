@@ -1,45 +1,20 @@
-<style>
-    .header-1 {
-        font-size: 2em;
-        font-weight: bold;
-    }
-
-    .header-2 {
-        font-size: 1.5em;
-        font-weight: bold;
-    }
-
-    .header-3 {
-        font-size: 1.2em;
-        font-weight: bold;
-    }
-
-    .header-4 {
-        font-size: 1em;
-        font-weight: bold;
-    }
-    ul {
-        list-style-type: none;
-    }
-</style>
-
 <nav>
     <details open>
-        <summary><span class="header-1">Accueil</span></summary>
+        <summary><h1>Accueil</h1></summary>
         <ul>
             <li>
                 <details>
-                    <summary><span class="header-2">Concept</span></summary>
+                    <summary><h2>Concept</h2></summary>
                     <ul style="list-style-position: inside;">
-                        <li><a href=""><span class="header-3">Intentions</span></a></li>
-                        <li><a href=""><span class="header-3">Univers</span></a></li>
+                        <li><a href=""><h3>Intentions<h3></a></li>
+                        <li><a href=""><h3>Univers</h3></a></li>
                         <li>
                             <details>
-                                <summary><a href=""><span class="header-3">Direction Artistique</span></a></summary>
+                                <summary><a href=""><h3>Direction Artistique</h3></a></summary>
                                 <ul style="list-style-position: inside;">
-                                    <li><a href=""><span class="header-4">Environnements</span></a></li>
-                                    <li><a href=""><span class="header-4">Interface Utilisateur</span></a></li>
-                                    <li><a href=""><span class="header-4">Ambiance sonore et SFX</span></a></li>
+                                    <li><a href=""><h4>Environnements</h4></a></li>
+                                    <li><a href=""><h4>Interface Utilisateur</h4></a></li>
+                                    <li><a href=""><h4>Ambiance sonore et SFX</h4></a></li>
                                 </ul>
                             </details>
                         </li>
@@ -48,26 +23,26 @@
             </li>
             <li>
                 <details>
-                    <summary><a href=""><span class="header-2">Game Design</span></a></summary>
+                    <summary><a href=""><h2>Game Design</h2></a></summary>
                     <ul style="list-style-position: inside;">
                         <li>
                             <details>
-                                <summary><a href=""><span class="header-3">Systèmes de jeu</span></a></summary>
+                                <summary><a href=""><h3>Systèmes de jeu</h3></a></summary>
                                 <ul style="list-style-position: inside;">
-                                    <li><a href=""><span class="header-4">Le Convoi</span></a></li>
-                                    <li><a href=""><span class="header-4">Les Modules</span></a></li>
-                                    <li><a href=""><span class="header-4">Ressources récupérable</span></a></li>
-                                    <li><a href=""><span class="header-4">les Xénoliths</span></a></li>
-                                    <li><a href=""><span class="header-4">Le H.U.B.</span></a></li>
+                                    <li><a href=""><h4>Le Convoi</h4></a></li>
+                                    <li><a href=""><h4>Les Modules</h4></a></li>
+                                    <li><a href=""><h4>Ressources récupérable</h4></a></li>
+                                    <li><a href=""><h4>les Xénoliths</h4></a></li>
+                                    <li><a href=""><h4>Le H.U.B.</h4></a></li>
                                 </ul>
                             </details>
                         </li>
                         <li>
                             <details>
-                                <summary><a href=""><span class="header-3">Boucle de Jeu</span></a></summary>
+                                <summary><a href=""><h3>Boucle de Jeu</h3></a></summary>
                                 <ul style="list-style-position: inside;">
-                                    <li><a href=""><span class="header-4">Les phases de transit</span></a></li>
-                                    <li><a href=""><span class="header-4">Les phases d'arrêt</span></a></li>
+                                    <li><a href=""><h4>Les phases de transit</h4></a></li>
+                                    <li><a href=""><h4>Les phases d'arrêt</h4></a></li>
                                 </ul>
                             </details>
                         </li>
