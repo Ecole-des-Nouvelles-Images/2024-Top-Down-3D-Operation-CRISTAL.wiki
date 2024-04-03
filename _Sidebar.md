@@ -1,17 +1,17 @@
 <nav>
     <details open>
         <summary><h1>Accueil</h1></summary>
-        <ul>
+        <ul style="list-style-type: none">
             <li>
                 <details>
                     <summary><h2>Concept</h2></summary>
-                    <ul style="list-style-position: inside;">
-                        <li><a href=""><h3>Intentions<h3></a></li>
+                    <ul style="list-style-position: inside; list-style-type: none">
+                        <li><a href=""><h3>Intentions</h3></a></li>
                         <li><a href=""><h3>Univers</h3></a></li>
                         <li>
                             <details>
                                 <summary><a href=""><h3>Direction Artistique</h3></a></summary>
-                                <ul style="list-style-position: inside;">
+                                <ul style="list-style-position: inside; list-style-type: none">
                                     <li><a href=""><h4>Environnements</h4></a></li>
                                     <li><a href=""><h4>Interface Utilisateur</h4></a></li>
                                     <li><a href=""><h4>Ambiance sonore et SFX</h4></a></li>
@@ -24,7 +24,7 @@
             <li>
                 <details>
                     <summary><a href=""><h2>Game Design</h2></a></summary>
-                    <ul style="list-style-position: inside;">
+                    <ul style="list-style-position: inside; list-style-type: none">
                         <li>
                             <details>
                                 <summary><a href=""><h3>Systèmes de jeu</h3></a></summary>
@@ -40,7 +40,7 @@
                         <li>
                             <details>
                                 <summary><a href=""><h3>Boucle de Jeu</h3></a></summary>
-                                <ul style="list-style-position: inside;">
+                                <ul style="list-style-position: inside; list-style-type: none">
                                     <li><a href=""><h4>Les phases de transit</h4></a></li>
                                     <li><a href=""><h4>Les phases d'arrêt</h4></a></li>
                                 </ul>
