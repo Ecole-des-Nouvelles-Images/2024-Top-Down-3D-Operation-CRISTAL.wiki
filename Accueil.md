@@ -14,7 +14,7 @@ Ce Wiki accueil et rassemble tous les documents de conceptions et ressources cr√
 * [[Direction Artistique]]
   * [[Environnements]]
   * [[Interface Utilisateur]]
-* [[Ambiance sonore et SFX]]
+  * [[Ambiance sonore et SFX]]
 
 ## [Game Design](Game-Design)
 
