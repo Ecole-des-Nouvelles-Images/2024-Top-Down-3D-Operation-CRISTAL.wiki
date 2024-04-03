@@ -13,7 +13,7 @@ Ce document résume et décrit la vision globale du  jeu ainsi que les différen
 Le jeu se veut accessible à une large base de joueurs, qu’ils soient occasionnels ou amateurs confirmé de jeux coopératifs.
 Dans cette optique, on souhaite proposer une ambiance accueillante visuellement et introduire un humour latent et un peu loufoque au travers d’un [Univers](Univers) futuriste, exotique et légèrement décalé.
 
-| ![](C:\Users\c.boyer\Travail\Top-Down-3D-Virtual-Vanguard.wiki\Resources\astroneer.jpg) | ![](C:\Users\c.boyer\Travail\Top-Down-3D-Virtual-Vanguard.wiki\Resources\Legitimate-Research-Jetpack-Joyride.jpg) |
+| ![](.\Resources\astroneer.jpg) | ![](.\Resources\Legitimate-Research-Jetpack-Joyride.jpg) |
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
 
 Afin de répondre à cette intention d’*accessibilité*, une attention particulière devra être portée sur la [Difficulté](Difficulté) et les [Contrôles](Contrôles).
