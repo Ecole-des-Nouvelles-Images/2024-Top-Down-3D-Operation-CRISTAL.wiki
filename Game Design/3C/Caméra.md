@@ -1,7 +1,8 @@
 # Caméra
 
 La Caméra est un des points centraux du jeu : les 3C.
-Dans *Opération C.R.I.S.T.A.L.*, plusieurs phases ou scènes proposent différent feelings aux joueurs, la caméra doit s’adapter ou avoir des comportements particuliers.
+
+Dans *Opération C.R.I.S.T.A.L.*, les phases ou scènes proposent différents feelings aux joueurs, la caméra doit s’adapter ou avoir des comportements particuliers.
 
 ### Phase de transit
 

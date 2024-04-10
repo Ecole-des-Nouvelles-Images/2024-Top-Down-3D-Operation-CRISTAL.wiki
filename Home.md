@@ -18,6 +18,11 @@ Ce Wiki accueil et rassemble tous les documents de conceptions et ressources cr�
 
 ## [Game Design](Game-Design)
 
+-   ### 3C
+    -   [[Caméra]]
+    -   [[Character]]
+    -   [[Contrôles]]
+
 * ### [[Systèmes de jeu]]
   
   * [[Le Convoi]]
