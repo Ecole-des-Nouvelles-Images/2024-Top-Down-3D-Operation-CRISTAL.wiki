@@ -12,11 +12,11 @@
 
 ## [Game Design](Game-Design)
 
--   ### [3C](3C)
+-   ### 3C
 
-    -   Camera
-    -   Character
-    -   Controls
+    -   [Caméra](Camera)
+    -   [Character](Character)
+    -   [Contrôles](Contrôles)
 
 - ### Systèmes de jeu
   
