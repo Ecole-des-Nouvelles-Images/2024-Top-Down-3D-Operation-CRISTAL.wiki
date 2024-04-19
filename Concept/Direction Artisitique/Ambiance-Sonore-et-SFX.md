@@ -8,7 +8,7 @@ Pour accompagner un maximum les joueurs dans leurs interactions avec les mécani
 - ### Laser
   - Son continu, avec un début progressif rapide (Ascendant ou descendant : variations ?)
   - Notes : Plusieurs occurrences, compatibles avec les variations ? L'idéal serait que la hauteur du son soit dynamique selon le niveau de batterie du module
-  - Refs : [Dome Keeper](https://www.youtube.com/watch?v=kfVJeB4On6Q) ; 
+  - Refs : [Dome Keeper](https://www.youtube.com/watch?v=kfVJeB4On6Q)
 - ### Bouclier
   - Deux sons distincts qui s’exécutent à l'activation et changement de côté du bouclier (ascendant) et à la désactivation du module (descendant).
   - Note : Variations moins importantes sur ce module.
