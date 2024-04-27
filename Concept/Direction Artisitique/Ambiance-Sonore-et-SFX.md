@@ -35,6 +35,10 @@ Les sons suivant ont une importance relative mais ils continuent de transmettre 
 - ### Module > Batterie pleine
   - L'information d'un module pleinement chargé est moins importante qu'un module déchargé mais un retour audio sera tout autant apprécié et cohérent.
   - Refs : [Astroneer - Batterie personnelle](https://www.youtube.com/watch?v=BYNvFFdn4L8)
+- ### Alerte durabilité faible [Composé]
+  - 2 variantes :
+    - Alerte brève, utilisé en phase de transit pour rappeler aux joueurs que le convoi est dans un état critique.
+    - Alerte continue, plutôt en phase d'arrêt où l'inquiétude des joueurs doit être sollicitée en permanence, sans être intrusif pour les autres sons. 
 
 ## Immersion
 
