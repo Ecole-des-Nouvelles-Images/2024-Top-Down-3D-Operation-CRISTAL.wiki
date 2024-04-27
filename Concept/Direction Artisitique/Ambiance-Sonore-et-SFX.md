@@ -5,8 +5,10 @@ Ci-dessous ce trouve une liste qui compile les besoins, avec les premières rech
 
 Pour accompagner un maximum les joueurs dans leurs interactions avec les mécaniques de jeu, la priorité doit être donnée sur les sons apportant un **retour**. Les différents effets sonore doivent véhiculer de l'information aux joueurs sur l'état du convoi, des modules, une action complétée ou les dangers qui approche.
 
-- ### Laser
-  - Son continu, avec un début progressif rapide (Ascendant ou descendant : variations ?)
+- ### Laser [Composé]
+  - 2 SFX sont nécessaires :
+    - Le "***burst***", un son court, descendant, qui marque la puissance du laser au moment du tir.
+    - Un son **continu**, moins fort, qui prend la suite du "*burst*" et qui dure tant que le tir est maintenu.
   - Notes : Plusieurs occurrences, compatibles avec les variations ? L'idéal serait que la hauteur du son soit dynamique selon le niveau de batterie du module
   - Refs : [Dome Keeper](https://www.youtube.com/watch?v=kfVJeB4On6Q)
 - ### Bouclier
